@@ -72,7 +72,9 @@ if (mapElement){
         popupAnchor: [0,-40]
     });
     // Add map tiles
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{attribution: '&copy; OpenStreetMap contributors'}).addTo(map);
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5yvr_1_1be940ad2bcc4fe064dc84ce", {
+    attribution: '&copy; OpenStreetMap contributors, &copy; CARTO'
+}).addTo(map);
 
     // Let user select location on map
     map.on("click", function(e){
